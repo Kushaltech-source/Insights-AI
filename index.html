@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InsightAI Analytics - Transform Your Business Data</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path><path d="M22 12A10 10 0 0 0 12 2v10z"></path></svg>
+                <span>InsightAI</span>
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#dashboard-preview">Live Demo</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-link">Login</a>
+                    <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content scroll-reveal">
+                <span class="badge">Next-Gen AI Platform</span>
+                <h1 class="hero-title">Transform Your Business Data Into <span class="gradient-text">AI-Powered Decisions</span></h1>
+                <p class="hero-subtitle">Upload your sales data and let AI discover hidden opportunities, predict trends, and help you grow revenue automatically.</p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+                    <a href="#dashboard-preview" class="btn btn-secondary btn-lg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Watch Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual scroll-reveal delay-1">
+                <div class="hero-dashboard-wrapper glass-panel">
+                    <div class="floating-insight glass-panel">
+                        <div class="insight-header">
+                            <span class="pulse-dot"></span>
+                            <h4>InsightAI Live AI Insight</h4>
+                        </div>
+                        <p>"High demand spike predicted for Electronics next weekend. Recommend shifting 15% more inventory."</p>
+                    </div>
+                    
+                    <div class="mockup-header">
+                        <div class="mockup-dots"><span></span><span></span><span></span></div>
+                        <div class="mockup-search">insightai-analytics.com/dashboard</div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-grid">
+                            <div class="mockup-sidebar">
+                                <div class="sidebar-item active"></div>
+                                <div class="sidebar-item"></div>
+                                <div class="sidebar-item"></div>
+                            </div>
+                            <div class="mockup-main">
+                                <div class="mockup-metrics">
+                                    <div class="mockup-card"><span class="label">Revenue</span><span class="val">₹15,40,000</span></div>
+                                    <div class="mockup-card"><span class="label">Growth</span><span class="val positive">+18%</span></div>
+                                </div>
+                                <div class="mockup-chart-placeholder">
+                                    <div class="bar bar-1"></div><div class="bar bar-2"></div><div class="bar bar-3"></div><div class="bar bar-4"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge badge-alert">The Reality</span>
+                <h2>"Running a business without analytics is like driving without a map."</h2>
+                <p>Without clear visual intelligence, critical gaps slip through the cracks daily.</p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card glass-panel scroll-reveal">
+                    <div class="problem-icon">❌</div>
+                    <h3>Data scattered across Excel files</h3>
+                    <p>Wasting hours digging through messy, disconnected spreadsheets instead of making strategy decisions.</p>
+                </div>
+                <div class="problem-card glass-panel scroll-reveal delay-1">
+                    <div class="problem-icon">❌</div>
+                    <h3>No understanding of customer behavior</h3>
+                    <p>Struggling to track retention patterns, high-value purchasers, and reasons for churn.</p>
+                </div>
+                <div class="problem-card glass-panel scroll-reveal delay-2">
+                    <div class="problem-icon">❌</div>
+                    <h3>Difficult decision making</h3>
+                    <p>Relying purely on gut feeling or historical guesswork rather than real-time hard data infrastructure.</p>
+                </div>
+                <div class="problem-card glass-panel scroll-reveal delay-3">
+                    <div class="problem-icon">❌</div>
+                    <h3>Missed revenue opportunities</h3>
+                    <p>Failing to capitalize on unexpected category trends, leaving cash on the table for competitors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Engineered Power</span>
+                <h2>Turn Complex Data into Concrete Revenue</h2>
+                <p>Enterprise-grade intelligence engineered directly for growing workflows.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-panel interactive-card scroll-reveal">
+                    <div class="feature-icon-wrapper gradient-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3>AI Business Insights</h3>
+                    <p>AI automatically analyzes your data metrics and provides specific, tactical recommendations instantly.</p>
+                </div>
+                <div class="feature-card glass-panel interactive-card scroll-reveal delay-1">
+                    <div class="feature-icon-wrapper gradient-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                    </div>
+                    <h3>Sales Analytics Dashboard</h3>
+                    <p>Track real-time revenue velocity, gross margins, specific product variations, and team velocity.</p>
+                </div>
+                <div class="feature-card glass-panel interactive-card scroll-reveal delay-2">
+                    <div class="feature-icon-wrapper gradient-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3>Customer Intelligence</h3>
+                    <p>Understand dynamic customer cohorts, segmentations, and structural buying timelines.</p>
+                </div>
+                <div class="feature-card glass-panel interactive-card scroll-reveal">
+                    <div class="feature-icon-wrapper gradient-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                    </div>
+                    <h3>Inventory Optimization</h3>
+                    <p>Identify slow-moving stock, holding patterns, and proactively mitigate future supply issues.</p>
+                </div>
+                <div class="feature-card glass-panel interactive-card scroll-reveal delay-1">
+                    <div class="feature-icon-wrapper gradient-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 6l-9.5 9.5-5-5L1 18"></path><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    </div>
+                    <h3>AI Forecasting</h3>
+                    <p>Predict upcoming performance cycles and structural volume adjustments using advanced time-series modeling.</p>
+                </div>
+                <div class="feature-card glass-panel interactive-card scroll-reveal delay-2">
+                    <div class="feature-icon-wrapper gradient-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <h3>Automated Reports</h3>
+                    <p>Compile complex internal reports into beautiful, executives-ready formats instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Seamless Workflow</span>
+                <h2>Four Steps to Data Freedom</h2>
+                <p>No coding, no data science experience required. Up and running under two minutes.</p>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-progress-line"><div class="timeline-progress-fill"></div></div>
+                
+                <div class="timeline-step scroll-reveal">
+                    <div class="step-marker">1</div>
+                    <div class="step-content glass-panel">
+                        <h3>Upload your business data</h3>
+                        <p>Drop your CSV, Excel, or integrated operational software exports right into our safe ingestion zone.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-step scroll-reveal">
+                    <div class="step-marker">2</div>
+                    <div class="step-content glass-panel">
+                        <h3>AI analyzes your information</h3>
+                        <p>Our localized intelligence architecture processes lines, correlations, and performance parameters instantly.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-step scroll-reveal">
+                    <div class="step-marker">3</div>
+                    <div class="step-content glass-panel">
+                        <h3>Dashboard generates insights</h3>
+                        <p>Beautiful, interactive graphs and plain-English recommendations render cleanly on your dashboard interface.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-step scroll-reveal">
+                    <div class="step-marker">4</div>
+                    <div class="step-content glass-panel">
+                        <h3>Take smarter business decisions</h3>
+                        <p>Execute real-world shifts backed entirely by pristine data projections to scale profit metrics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard-preview" class="dashboard-preview-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Live Interface Preview</span>
+                <h2>Real Analytics, Simplified Visibility</h2>
+                <p>Click the analytical performance tracking cards to dynamically simulate operational performance adjustments.</p>
+            </div>
+
+            <div class="dashboard-container glass-panel scroll-reveal">
+                <div class="dashboard-metrics-grid">
+                    <div class="metric-card glass-panel interactive-card" data-metric="revenue">
+                        <div class="metric-info">
+                            <span class="metric-label">Total Revenue</span>
+                            <h3 class="metric-value counter" data-target="1540000">₹0</h3>
+                        </div>
+                        <span class="metric-growth positive">+18%</span>
+                    </div>
+                    <div class="metric-card glass-panel interactive-card" data-metric="growth">
+                        <div class="metric-info">
+                            <span class="metric-label">Growth Velocity</span>
+                            <h3 class="metric-value"><span class="counter" data-target="18">0</span>%</h3>
+                        </div>
+                        <span class="metric-growth positive">Target Met</span>
+                    </div>
+                    <div class="metric-card glass-panel interactive-card" data-metric="orders">
+                        <div class="metric-info">
+                            <span class="metric-label">Orders Processed</span>
+                            <h3 class="metric-value counter" data-target="2540">0</h3>
+                        </div>
+                        <span class="metric-growth positive">+12.4%</span>
+                    </div>
+                    <div class="metric-card glass-panel interactive-card" data-metric="customers">
+                        <div class="metric-info">
+                            <span class="metric-label">Active Segments</span>
+                            <h3 class="metric-value counter" data-target="1250">0</h3>
+                        </div>
+                        <span class="metric-growth positive">New Peak</span>
+                    </div>
+                </div>
+
+                <div class="dashboard-charts-grid">
+                    <div class="chart-box glass-panel">
+                        <h4>Revenue Trend Line</h4>
+                        <div class="chart-visualization line-chart">
+                            <svg class="svg-chart" viewBox="0 0 500 200">
+                                <defs>
+                                    <linearGradient id="chart-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="var(--accent-cyan)" stop-opacity="0.4"/>
+                                        <stop offset="100%" stop-color="var(--accent-cyan)" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path class="chart-path" d="M 0 180 Q 100 140 200 110 T 400 60 T 500 40" fill="none" stroke="var(--accent-cyan)" stroke-width="4"/>
+                                <path d="M 0 180 Q 100 140 200 110 T 400 60 T 500 40 L 500 200 L 0 200 Z" fill="url(#chart-grad)"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-box glass-panel">
+                        <h4>Sales Category Share</h4>
+                        <div class="chart-visualization bar-chart-flex">
+                            <div class="flex-bar-row"><span class="cat-label">Electronics</span><div class="bar-fill-wrapper"><div class="bar-fill-fill" style="width: 55%"></div></div><span class="cat-perc">55%</span></div>
+                            <div class="flex-bar-row"><span class="cat-label">Apparel</span><div class="bar-fill-wrapper"><div class="bar-fill-fill" style="width: 25%"></div></div><span class="cat-perc">25%</span></div>
+                            <div class="flex-bar-row"><span class="cat-label">Groceries</span><div class="bar-fill-wrapper"><div class="bar-fill-fill" style="width: 20%"></div></div><span class="cat-perc">20%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ai-demo-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Interactive Conversational UI</span>
+                <h2>Ask InsightAI Real Questions</h2>
+                <p>Test run our deep natural language query model. Choose an analytics command below:</p>
+            </div>
+
+            <div class="ai-chat-interface glass-panel scroll-reveal">
+                <div class="chat-header">
+                    <div class="ai-avatar">AI</div>
+                    <div class="chat-status-info">
+                        <h3>InsightAI Agent</h3>
+                        <span>Active Analytics Engine</span>
+                    </div>
+                </div>
+                
+                <div class="chat-body" id="chat-body-container">
+                    <div class="chat-bubble user-bubble">Analyze my sales performance</div>
+                    <div class="chat-bubble ai-bubble typing-indicator-bubble">
+                        <div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>
+                    </div>
+                </div>
+
+                <div class="chat-presets">
+                    <button class="preset-btn active" data-prompt="sales">Performance Audit</button>
+                    <button class="preset-btn" data-prompt="inventory">Stock Risks</button>
+                    <button class="preset-btn" data-prompt="margins">Profit Trajectories</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Flexible Commitments</span>
+                <h2>Scalable Pricing Options For Every Tier</h2>
+                
+                <div class="pricing-toggle-container">
+                    <span>Monthly Billing</span>
+                    <label class="switch">
+                        <input type="checkbox" id="billing-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Yearly Billing <mark class="save-badge">Save 20%</mark></span>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card glass-panel scroll-reveal">
+                    <div class="plan-header">
+                        <h3>Starter</h3>
+                        <p>For small operations</p>
+                        <div class="price-box">
+                            <span class="currency">₹</span>
+                            <span class="price-value" data-monthly="999" data-yearly="799">999</span>
+                            <span class="duration">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Upload CSV/Excel files</li>
+                        <li>✓ Basic dashboards</li>
+                        <li>✓ Revenue analytics</li>
+                        <li>✓ Monthly reports</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary btn-full">Start Free Trial</a>
+                </div>
+
+                <div class="pricing-card glass-panel featured-plan scroll-reveal delay-1">
+                    <div class="featured-tag">⭐ MOST POPULAR</div>
+                    <div class="plan-header">
+                        <h3>Growth</h3>
+                        <p>For growing operations</p>
+                        <div class="price-box">
+                            <span class="currency">₹</span>
+                            <span class="price-value" data-monthly="2999" data-yearly="2399">2999</span>
+                            <span class="duration">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Everything in Starter</li>
+                        <li>✓ AI business insights</li>
+                        <li>✓ Customer analytics</li>
+                        <li>✓ Sales forecasting</li>
+                        <li>✓ Inventory analysis</li>
+                        <li>✓ Unlimited dashboards</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Start Growing</a>
+                </div>
+
+                <div class="pricing-card glass-panel scroll-reveal delay-2">
+                    <div class="plan-header">
+                        <h3>Enterprise</h3>
+                        <p>For complex teams</p>
+                        <div class="price-box">
+                            <span class="currency">₹</span>
+                            <span class="price-value" data-monthly="9999" data-yearly="7999">9999</span>
+                            <span class="duration">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Everything in Growth</li>
+                        <li>✓ Custom dashboards</li>
+                        <li>✓ Multiple users</li>
+                        <li>✓ API access</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Dedicated analytics setup</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary btn-full">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonial-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Proven Execution</span>
+                <h2>Trusted by High-Velocity Operators</h2>
+                <p>See how standard business configurations shift into hyper-growth mode.</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass-panel scroll-reveal">
+                    <p class="testimonial-text">"InsightAI optimized our stock layout in less than three weeks. We managed to completely cut down on slow-moving inventory patterns."</p>
+                    <div class="user-meta">
+                        <div>
+                            <h4>Rajesh Kumar</h4>
+                            <span class="user-role">E-commerce Seller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-panel scroll-reveal delay-1">
+                    <p class="testimonial-text">"We no longer guess which product categories drive actual long-term value. The automated reports provide complete, transparent clarity."</p>
+                    <div class="user-meta">
+                        <div>
+                            <h4>Ananya Sharma</h4>
+                            <span class="user-role">Retail Boutique Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-panel scroll-reveal delay-2">
+                    <p class="testimonial-text">"As a startup scaling quickly, we couldn't afford an internal data science team. InsightAI solved our entire visibility block overnight."</p>
+                    <div class="user-meta">
+                        <div>
+                            <h4>Vikram Malhotra</h4>
+                            <span class="user-role">D2C Brand Founder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section section-padding">
+        <div class="container FAQ-container">
+            <div class="section-header scroll-reveal">
+                <span class="badge">Product Intelligence</span>
+                <h2>Frequently Asked Queries</h2>
+            </div>
+
+            <div class="faq-accordion-wrapper">
+                <div class="faq-item glass-panel scroll-reveal">
+                    <button class="faq-trigger">
+                        <span>How does AI analyze my data?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>Our custom internal processing pipelines run clean trend vector calculations, sorting out anomaly spikes, pattern matching, and distribution variables seamlessly to give raw analytical clarity.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel scroll-reveal">
+                    <button class="faq-trigger">
+                        <span>What file formats are supported?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>We support standard production exports including structured CSV files, Microsoft Excel extensions (.xlsx, .xls), and straightforward webhooks integrations.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel scroll-reveal">
+                    <button class="faq-trigger">
+                        <span>Is my data secure?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>Absolutely. All files processed through our platform undergo standard AES-256 structural encryption patterns during transit and at rest cycles.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel scroll-reveal">
+                    <button class="faq-trigger">
+                        <span>Can I cancel anytime?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>Yes. You maintain absolute subscription control. Switch tiers, modify parameters, or terminate structural usage cycles instantly via your account management tab.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel scroll-reveal">
+                    <button class="faq-trigger">
+                        <span>Do I need technical knowledge?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-panel">
+                        <p>None at all. The software is intentionally decoupled from code interfaces. If you know how to read simple performance indicators, you are ready to scale operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section section-padding">
+        <div class="container contact-container">
+            <div class="contact-info-panel scroll-reveal">
+                <h2>Ready to unlock your business growth?</h2>
+                <p>Set up an orchestration review call with our solutions consultants or initiate immediate self-service configurations.</p>
+                <div class="contact-stats">
+                    <div class="stat-mini"><h4>99.9%</h4><span>Uptime Metric</span></div>
+                    <div class="stat-mini"><h4>14 Days</h4><span>Trial Window</span></div>
+                </div>
+            </div>
+
+            <div class="contact-form-card glass-panel scroll-reveal delay-1">
+                <form id="saas-contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="form-name">Name</label>
+                        <input type="text" id="form-name" placeholder="John Doe" required>
+                        <span class="error-msg">Please input a valid name string</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Business Email</label>
+                        <input type="email" id="form-email" placeholder="john@company.com" required>
+                        <span class="error-msg">Please input a valid business email configuration</span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-company">Company Name</label>
+                            <input type="text" id="form-company" placeholder="Acme Corp" required>
+                            <span class="error-msg">Required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-type">Business Type</label>
+                            <select id="form-type" required>
+                                <option value="" disabled selected>Select option</option>
+                                <option value="retail">Retail</option>
+                                <option value="ecommerce">E-commerce</option>
+                                <option value="restaurant">Restaurant</option>
+                                <option value="startup">Startup / Other</option>
+                            </select>
+                            <span class="error-msg">Required</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" rows="4" placeholder="Tell us about your analytics goals..." required></textarea>
+                        <span class="error-msg">Required</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Request Demo</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path><path d="M22 12A10 10 0 0 0 12 2v10z"></path></svg>
+                    <span>InsightAI</span>
+                </a>
+                <p>Autonomous intelligence processing systems built for modern growth metrics.</p>
+            </div>
+            
+            <div class="footer-nav-groups">
+                <div class="footer-group">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 InsightAI Analytics Inc. All structural execution modules reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
